@@ -1,0 +1,12 @@
+{
+ "skills": [
+  {
+   "name": "commit-message",
+   "description": "Write a clear git commit message from the staged (or all) changes and commit. Use when the user asks to commit, or asks for a commit message.",
+   "version": "1.0.0",
+   "files": [
+    "SKILL.md"
+   ]
+  }
+ ]
+}
